@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>垃圾分类拖拖乐</title>
+  <link rel="stylesheet" href="/src/style.css" /> <!-- 可选，复用全局样式 -->
+  <style>
+    /* 简单居中，可按需扩展 */
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: #f5f7fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+
+  <!-- ① 先引 Vue -->
+  <script type="importmap">
+  {
+    "imports": {
+      "vue": "https://unpkg.com/vue@3/dist/vue.esm-browser.js"
+    }
+  }
+  </script>
+
+  <!-- ② 直接挂载 Game2 -->
+  <script type="module">
+    import { createApp } from 'vue'
+    import Game2 from '/src/components/Game2.vue'
+
+    createApp(Game2).mount('#app')
+  </script>
+</body>
+</html>

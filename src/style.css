@@ -1,0 +1,122 @@
+body{
+  background-color: rgba(152, 251, 152, 0.2);
+  width: 100%;
+
+}
+
+
+/* 头部 */
+#header {
+	margin: auto;
+	float: left;
+	width: 100%;
+	height: 200px;
+	background-color: white;
+	display: flex;
+	justify-content: center;
+}
+#title{
+	display: flex;
+}
+#img1 {
+	width: 350px;
+	height: 200px;
+	margin-top: -10px;
+}
+#text {
+	margin-left: -110px;
+	margin-top: 60px;
+	font-size: 40px;
+	font-weight: 600;
+	color: white;
+	width: 370px;
+	text-shadow:
+		0 0 2px #2e7d32,
+		0 0 6px #4caf50,
+		0 0 10px #81c784;
+	letter-spacing: 4px;
+	line-height: 1.4;
+	text-decoration: none;
+}
+#img2 {
+	width: 520px;
+	height: 100px;
+	margin-left: 50px;
+	margin-top: 30px;
+}
+#img3 {
+	width: 320px;
+	height: 80px;
+	margin-left: 170px;
+	margin-top: 30px;
+}
+#img4 {
+	width: 250px;
+	height: 100px;
+	margin-left: 140px;
+	margin-top: 30px;
+}
+
+
+/* 导航栏 */
+#nav {
+	width: 100%;
+	margin-top: 200px;
+	height: 70px;
+	border-radius: 10px;
+	background-color: white;
+	box-shadow: 0 4px 12px rgba(30, 66, 32, 0.2);
+	font-size: 30px;
+	font-weight: 500;
+	letter-spacing: 3px;
+	display: flex;
+}
+#navcontent{
+	/* 给所有相邻元素加间距  */
+	margin: auto;
+	color: #000;
+}
+.nav{
+	color: #000;
+	text-decoration: none;
+}
+.nav:hover{
+	color: limegreen;
+}
+
+
+/* 页脚 */
+footer {
+	width: 2280px;
+	background-color: #1e4220;
+	color: white;
+	text-align: center;
+	padding: 3rem 2rem;
+	position: relative;
+	overflow: hidden;
+}
+footer:before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	opacity: 0.2;
+}
+.social-links {
+	margin-top: 1.5rem;
+	position: relative;
+}
+.social-links a {
+	color: white;
+	font-size: 1.8rem;
+	margin: 0 1.2rem;
+	text-decoration: none;
+	transition: all 0.3s ease;
+	display: inline-block;
+}
+.social-links a:hover {
+	color: #a8d5a8;
+	transform: translateY(-3px);
+}
